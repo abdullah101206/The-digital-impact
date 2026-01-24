@@ -1,0 +1,118 @@
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .service_heading1 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .provide {
+        color: #0796d6;
+    }
+
+    .service_heading2 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .our {
+        color: #0796d6;
+    }
+
+    .service_heading3 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .developers {
+        color: #0796d6;
+    }
+
+    .allcards {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .card {
+        width: 168px;
+        height: 250px;
+        background-color: #ffffff;
+        border-radius: 12px;
+        text-align: center;
+        padding: 25px 20px 30px;
+        border-top: 6px solid #0796d6;
+        border-bottom: 6px solid #0796d6;
+        border-right: 3px solid #c3e5f5;
+        border-left: 3px solid #c3e5f5;
+    }
+
+    .card h3 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #000;
+    }
+
+    .card p {
+        font-size: 14px;
+        line-height: 1.7;
+        color: #333;
+    }
+
+    .card p span {
+        color: #0796d6;
+        font-weight: 600;
+    }
+
+    .icons {
+        color: #83caea;
+        font-size: 20px;
+    }
+
+    .industries_div {
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    .industries {
+        font-size: 20;
+    }
+
+    .work_div {
+        display: flex;
+        justify-content: center;
+        color: #0796d6;
+        font-size: 20;
+    }
+
+    .para_div {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .change_bg {
+        background-color: #f7f7f7;
+    }
+
+    .icons {
+        display: flex;
+        justify-content: center;
+        gap: 260px;
+    }
+
+    .icon {
+        font-size: 130px;
+    }
+
+    .list1 {
+        display: flex;
+        justify-content: center;
+        gap: 300px;
+        font-weight: bold;
+    }

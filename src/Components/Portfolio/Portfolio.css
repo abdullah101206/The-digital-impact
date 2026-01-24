@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.projects {
+    margin-top: 20px;
+}
+
+.port_para {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.project-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+}
+
+.project-info {
+    max-width: 450px;
+    color: #0796d6;
+}
+
+.industry {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.services {
+    margin-bottom: 30px;
+}
+
+.service {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.tech {
+    display: flex;
+    gap: 15px;
+}
+
+.project-image img {
+    max-width: 520px;
+    width: 100%;
+    border-radius: 10px;
+}
